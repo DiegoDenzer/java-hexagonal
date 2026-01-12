@@ -1,5 +1,7 @@
 package core;
 
+import core.produto.Produto;
+import core.produto.Status;
 import org.junit.jupiter.api.Test;
 
 import java.math.BigDecimal;

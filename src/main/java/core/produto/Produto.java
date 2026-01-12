@@ -1,4 +1,4 @@
-package core;
+package core.produto;
 
 import java.math.BigDecimal;
 import java.util.Objects;
